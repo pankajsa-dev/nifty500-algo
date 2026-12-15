@@ -1,6 +1,6 @@
-# Momentum picks — prices as of 2026-12-11
+# Momentum picks — prices as of 2026-12-14
 
-Market filter: Nifty 500 at 24,227 vs 200-day average 22,843 → **ON, buying allowed**
+Market filter: Nifty 500 at 24,223 vs 200-day average 22,848 → **ON, buying allowed**
 
 Portfolio size used: ₹100,000 → about ₹10,000 per stock.
 
@@ -8,18 +8,18 @@ Portfolio size used: ₹100,000 → about ₹10,000 per stock.
 
 | Rank | Stock | Last close (₹) | Shares for ₹10,000 | 6-month return |
 |---|---|---|---|---|
-| 1 | STLTECH | 584.90 | 17 | +24% |
-| 2 | CUPID | 465.20 | 21 | +128% |
-| 3 | LAURUSLABS | 2,724.00 | 3 | +75% |
-| 4 | CPPLUS | 4,309.30 | 2 | +26% |
-| 5 | RUBICON | 1,979.80 | 5 | +34% |
-| 6 | SANSERA | 5,404.10 | 1 | +63% |
-| 7 | ATHERENERG | 2,022.00 | 4 | +82% |
-| 8 | HFCL | 182.55 | 54 | +30% |
-| 9 | WELCORP | 2,202.60 | 4 | +59% |
-| 10 | ANANDRATHI | 2,440.00 | 4 | +37% |
+| 1 | CUPID | 437.75 | 22 | +141% |
+| 2 | SANSERA | 5,332.20 | 1 | +61% |
+| 3 | CPPLUS | 4,410.00 | 2 | +25% |
+| 4 | LAURUSLABS | 2,775.00 | 3 | +72% |
+| 5 | RUBICON | 1,999.20 | 5 | +33% |
+| 6 | ATHERENERG | 2,030.00 | 4 | +87% |
+| 7 | HFCL | 178.08 | 56 | +22% |
+| 8 | WELCORP | 2,159.20 | 4 | +54% |
+| 9 | ANANDRATHI | 2,440.00 | 4 | +35% |
+| 10 | SAILIFE | 2,029.50 | 4 | +56% |
 
-Ranks 11–30 (keep these if you already hold them): SAILIFE, DIVISLAB, ACUTAAS, SONACOMS, GLAND, LENSKART, ACMESOLAR, SHYAMMETL, HONASA, AETHER, MTARTECH, SYRMA, MCX, WELSPUNLIV, NAVINFLUOR, AUROPHARMA, EMCURE, MAHABANK, SHRIPISTON, INOXINDIA
+Ranks 11–30 (keep these if you already hold them): DIVISLAB, ACUTAAS, SONACOMS, GLAND, ACMESOLAR, MTARTECH, HONASA, AETHER, SYRMA, LENSKART, SHYAMMETL, NAVINFLUOR, EMCURE, MCX, AUROPHARMA, WELSPUNLIV, GRANULES, MAHABANK, INOXINDIA, PVRINOX
 
 ## What to do
 
